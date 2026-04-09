@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html class="dark" lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Obsidian Archive — RPG Tracker</title>
+  <meta name="description" content="Gerenciador de sessões de RPG de mesa. Controle personagens, monstros, dados e combate estilo D&D."/>
+  <meta name="keywords" content="RPG, D&D, Tabletop, VTT, Tracker, Mestre de Jogo"/>
+  <meta name="theme-color" content="#111125"/>
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="The Obsidian Archive — RPG Tracker"/>
+  <meta property="og:description" content="Plataforma avançada para Mestres e Jogadores de RPG de mesa."/>
+  <meta property="og:url" content="https://theobsidianarchive.app/"/>
+  <meta property="og:image" content="https://theobsidianarchive.app/og-image.jpg"/>
+
+  <!-- TailwindCSS CDN -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet"/>
+
+  <!-- Material Symbols -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+  <!-- Tailwind Config (Material Design 3 Dark Theme - Obsidian Archive) -->
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "secondary-fixed-dim": "#bbc5eb",
+            "surface-container-high": "#28283d",
+            "outline-variant": "#4f4634",
+            "surface-container": "#1e1e32",
+            "primary-fixed": "#ffdfa0",
+            "surface-dim": "#111125",
+            "inverse-on-surface": "#2f2e43",
+            "primary-container": "#d4a017",
+            "on-primary": "#402d00",
+            "error": "#ffb4ab",
+            "on-background": "#e2e0fc",
+            "on-surface": "#e2e0fc",
+            "on-secondary-fixed-variant": "#3b4665",
+            "on-secondary": "#252f4d",
+            "inverse-surface": "#e2e0fc",
+            "on-tertiary-container": "#702319",
+            "primary-fixed-dim": "#f6be39",
+            "on-secondary-container": "#aab4d9",
+            "on-tertiary-fixed-variant": "#7c2c22",
+            "on-secondary-fixed": "#0f1a37",
+            "on-surface-variant": "#d3c5ae",
+            "surface-container-highest": "#333348",
+            "secondary-container": "#3b4665",
+            "surface-tint": "#f6be39",
+            "on-primary-fixed-variant": "#5c4300",
+            "on-primary-fixed": "#261a00",
+            "on-tertiary": "#5e160e",
+            "tertiary-fixed": "#ffdad4",
+            "surface-bright": "#37374d",
+            "on-error-container": "#ffdad6",
+            "secondary-fixed": "#dae1ff",
+            "on-tertiary-fixed": "#400101",
+            "surface": "#111125",
+            "surface-variant": "#333348",
+            "surface-container-lowest": "#0c0c1f",
+            "outline": "#9b8f7a",
+            "inverse-primary": "#795900",
+            "on-primary-container": "#503a00",
+            "primary": "#f6be39",
+            "surface-container-low": "#1a1a2e",
+            "tertiary-fixed-dim": "#ffb4a8",
+            "secondary": "#bbc5eb",
+            "on-error": "#690005",
+            "background": "#111125",
+            "tertiary-container": "#f68a7a",
+            "tertiary": "#ffb4a8",
+            "error-container": "#93000a"
+          },
+          fontFamily: {
+            "headline": ["Newsreader", "serif"],
+            "body": ["Noto Serif", "serif"],
+            "label": ["Space Grotesk", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0px",
+            "lg": "0px",
+            "xl": "0px",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/tokens.css"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+
+<body class="bg-surface text-on-surface font-body">
+  <!-- App Root -->
+  <div id="app">
+    <!-- Loading State -->
+    <div class="min-h-screen flex items-center justify-center">
+      <div class="text-center space-y-4">
+        <span class="material-symbols-outlined text-6xl text-primary animate-pulse">auto_stories</span>
+        <p class="font-headline text-2xl text-primary">Carregando...</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts (load order matters) -->
+  <script src="js/state.js"></script>
+  <script src="js/dice.js"></script>
+  <script src="js/character-creator.js"></script>
+  <script src="js/battle-system.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/profile-view.js"></script>
+  <script src="js/jogadores-view.js"></script>
+  <script src="js/skills-view.js"></script>
+  <script src="js/master-view.js"></script>
+  <script src="js/battle-view.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
